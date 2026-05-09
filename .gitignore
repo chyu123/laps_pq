@@ -1,0 +1,12 @@
+Apply
+# Dependency directories and vendor folders
+/vendor/
+composer.lock
+
+# Compiled files, cache, and temporary data
+*.class
+*~
+
+# Operating System files
+.DS_Store
+Thumbs.db

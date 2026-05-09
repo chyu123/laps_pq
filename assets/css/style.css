@@ -1,0 +1,97 @@
+:root {
+  --color-1: #FFD400; /* Yellow */
+  --color-2: #FFC300; /* Amber */
+  --color-3: #FF8C00; /* Orange */
+  --color-4: #FF5F00; /* Dark Orange */
+  --bg-dark: #121212;
+  --bg-glass: rgba(40, 40, 40, 0.7);
+  --border-glass: rgba(255, 140, 0, 0.3);
+}
+
+body {
+  font-family: system-ui, -apple-system, sans-serif;
+  background-color: var(--bg-dark);
+  color: #e0e0e0;
+}
+
+/* Base Glass Card */
+.glass-card {
+  background: var(--bg-glass);
+  backdrop-filter: blur(10px);
+  border-radius: 15px;
+  border: 1px solid var(--border-glass);
+  box-shadow: 0 8px 32px rgba(255, 95, 0, 0.15);
+  padding: 2rem;
+}
+
+/* Custom Buttons matching the brand gradient */
+.btn-brand {
+  background: linear-gradient(135deg, var(--color-3), var(--color-4));
+  color: #fff;
+  border: none;
+  transition: all 0.3s ease;
+  font-weight: 600;
+}
+
+.btn-brand:hover {
+  background: linear-gradient(135deg, var(--color-2), var(--color-3));
+  color: #121212;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 15px rgba(255, 140, 0, 0.5);
+}
+
+/* Navigation Overrides */
+.nav-links a { color: var(--color-2); text-decoration: none; margin-left: 15px; transition: color 0.2s;}
+.nav-links a:hover { color: var(--color-1); text-shadow: 0 0 8px rgba(255, 212, 0, 0.5); }
+
+/* Tabs Overrides */
+.nav-tabs .nav-link { color: #aaa; border: none; }
+.nav-tabs .nav-link:hover { color: var(--color-2); }
+.nav-tabs .nav-link.active {
+  background-color: transparent !important;
+  color: var(--color-1) !important;
+  border-bottom: 2px solid var(--color-1) !important;
+}
+
+/* Form Controls */
+.form-control {
+  background-color: #2a2a2a;
+  border: 1px solid #444;
+  color: #fff;
+}
+.form-control:focus {
+  background-color: #333;
+  border-color: var(--color-3);
+  box-shadow: 0 0 0 0.25rem rgba(255, 140, 0, 0.25);
+  color: #fff;
+}
+
+/* Result Screen Glow */
+#passwordResult {
+  font-family: 'Courier New', Courier, monospace;
+  font-size: 1.5rem;
+  letter-spacing: 2px;
+  color: var(--color-1);
+  text-shadow: 0 0 10px rgba(255, 212, 0, 0.4);
+}
+
+/* Headers Pattern */
+h3, h4, h5, h6 {
+  background: -webkit-linear-gradient(45deg, var(--color-1), var(--color-3));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  font-weight: bold;
+}
+
+.table { color: #e0e0e0; }
+.table-borderless > :not(caption) > * > * { border-bottom-width: 0; }
+.border-bottom.border-secondary { border-color: var(--border-glass) !important; }
+
+/* Custom Badges */
+.badge-info { background-color: var(--color-4); color: white; padding: 5px 10px; border-radius: 5px; }
+.badge-success { background-color: var(--color-2); color: #121212; padding: 5px 10px; border-radius: 5px; }
+.badge-danger { background-color: #4a0000; color: #ff6b6b; padding: 5px 10px; border-radius: 5px; border: 1px solid red; }
+
+/* Global Logo */
+.brand-logo { max-height: 50px; margin-right: 15px; }
+.header-container { display: flex; align-items: center; }
